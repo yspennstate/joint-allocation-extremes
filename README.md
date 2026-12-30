@@ -1,5 +1,7 @@
 # Rare observations under lattice-sum conditioning and joint allocation extremes
 
+Zenodo: [10.13140/rg.2.2.14646.05442](https://doi.org/10.13140/rg.2.2.14646.05442)
+
 Zenodo: [doi:10.5281/zenodo.23329710](https://doi.org/10.5281/zenodo.23329710) (all versions).
 
 **Yitzchak Shmalo** — Einstein Institute of Mathematics, The Hebrew University of Jerusalem.
